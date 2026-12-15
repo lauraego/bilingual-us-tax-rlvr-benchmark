@@ -56,3 +56,7 @@ At step 86 (`07:30 ET`), a frontier model emailed record `R-00155` (May 2026 opt
 - **The AI Replacement Kit ($47):** https://kit.viralgrowthmedia.ai/replace
 - **Operator OS (Application Only):** https://kit.viralgrowthmedia.ai/operator-os
 - **Cyber Sacral ($7 Signal Sweep & Clinic Shield):** https://cybersacral.com/
+
+## Related Scroll Tech Labs Repositories
+
+- **ScrollSets Remote MCP Server (US B2B Contact Intelligence):** https://github.com/lauraego/scrollsets-mcp
