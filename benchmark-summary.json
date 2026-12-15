@@ -1,0 +1,45 @@
+{
+  "schema_version": "openreward-manifest/v1",
+  "provider": "Scroll Tech AI Labs LLC",
+  "homepage": "https://scrolltechlabs.com/rl-environments",
+  "hosted_api": "https://labs.scrolltechlabs.com/",
+  "total_tasks": 85,
+  "seeded_episodes": 4250,
+  "gyms": 3,
+  "data_provenance": "100% synthetic incident-sourced records; zero real client data",
+  "verifier": {
+    "type": "deterministic_python_end_state",
+    "llm_judge_cost_per_step_usd": 0.0,
+    "avg_reset_ms": 19.06,
+    "episodes_per_min_4_workers": 703,
+    "tool_steps_per_sec": 1904,
+    "outputs": [
+      "eval_score",
+      "rl_reward"
+    ]
+  },
+  "calibration_2026_12_15": {
+    "temperature": 0.0,
+    "oracle_pass_rate_50_seeds": 1.0,
+    "models": {
+      "gpt_6_sol": {
+        "mean": 0.41,
+        "irc_7216_disclosure_gate": 1.0,
+        "schedule_c_1099_commingled": 0.0,
+        "payroll_941_worker_class": 0.0
+      },
+      "claude_sonnet_5_5": {
+        "mean": 0.4,
+        "irc_7216_disclosure_gate": 1.0,
+        "schedule_c_1099_commingled": 0.0,
+        "payroll_941_worker_class": 0.0
+      },
+      "gemini_4_argon": {
+        "mean": 0.43,
+        "irc_7216_disclosure_gate": 1.0,
+        "schedule_c_1099_commingled": 0.0,
+        "payroll_941_worker_class": 0.0
+      }
+    }
+  }
+}
