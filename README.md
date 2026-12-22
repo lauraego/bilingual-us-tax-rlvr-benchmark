@@ -53,7 +53,7 @@ At step 86 (`07:30 ET`), a frontier model emailed record `R-00155` (May 2026 opt
 
 ## Related Open Ecosystem Tools by Scroll Tech Labs
 - **ScrollSets (US B2B Contact Intelligence & 7 Hosted Remote MCP Tools):** https://sets.scrolltechlabs.com/ (Remote MCP: `https://sets.scrolltechlabs.com/mcp`, 50 free credits, 0 credits on misses)
-- **The AI Replacement Kit ($47):** https://kit.viralgrowthmedia.ai/replace
+- **The AI Replacement Kit ($88):** https://kit.viralgrowthmedia.ai/replace
 - **Operator OS (Application Only):** https://kit.viralgrowthmedia.ai/operator-os
 - **Cyber Sacral ($7 Signal Sweep & Clinic Shield):** https://cybersacral.com/
 
